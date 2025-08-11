@@ -1,0 +1,9 @@
+
+
+## Linux (UFW)
+```bash
+sudo ufw status verbose
+sudo ufw deny 23/tcp
+sudo ufw allow 22/tcp
+nc -zv localhost 23
+sudo ufw delete deny 23/tcp
